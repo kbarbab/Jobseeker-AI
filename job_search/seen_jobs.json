@@ -137,6 +137,12 @@
     "title": "Applied AI Engineer, AI for Mistral",
     "url": "https://www.arbeitnow.fr/jobs/companies/mistralai/applied-ai-engineer-ai-for-mistral-paris-22161"
   },
+  "arbeitnow:applied-ai-engineer-beneficial-deployments-lab-automation-london-195597": {
+    "company": "anthropic",
+    "first_seen": "2026-12-03T06:53:38.391682+00:00",
+    "title": "Applied AI Engineer, Beneficial Deployments (Lab Automation)",
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/anthropic/applied-ai-engineer-beneficial-deployments-lab-automation-london-195597"
+  },
   "arbeitnow:applied-ai-engineer-beneficial-deployments-life-sciences-clinical-trials-drug-repurposing-london-183917": {
     "company": "anthropic",
     "first_seen": "2026-10-07T01:11:15.747541+00:00",
@@ -262,6 +268,24 @@
     "first_seen": "2026-08-20T22:20:02.556561+00:00",
     "title": "Applied AI Engineer",
     "url": "https://www.arbeitnow.co.uk/jobs/companies/openai/applied-ai-engineer-london-15889"
+  },
+  "arbeitnow:applied-ai-engineer-london-443578": {
+    "company": "Mistral.ai",
+    "first_seen": "2026-12-03T06:53:38.391682+00:00",
+    "title": "Applied AI Engineer",
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/mistralai/applied-ai-engineer-london-443578"
+  },
+  "arbeitnow:applied-ai-engineer-munich-117983": {
+    "company": "Mistral.ai",
+    "first_seen": "2026-12-03T06:53:38.391682+00:00",
+    "title": "Applied AI Engineer",
+    "url": "https://www.arbeitnow.com/jobs/companies/mistralai/applied-ai-engineer-munich-117983"
+  },
+  "arbeitnow:applied-ai-engineer-paris-437272": {
+    "company": "Mistral.ai",
+    "first_seen": "2026-12-03T06:53:38.391682+00:00",
+    "title": "Applied AI Engineer",
+    "url": "https://www.arbeitnow.fr/jobs/companies/mistralai/applied-ai-engineer-paris-437272"
   },
   "arbeitnow:applied-ai-engineer-startups-london-117424": {
     "company": "anthropic",
@@ -395,6 +419,24 @@
     "title": "Senior Applied AI Engineer",
     "url": "https://www.arbeitnow.com/jobs/companies/resonance/senior-applied-ai-engineer-berlin-298104"
   },
+  "arbeitnow:senior-applied-ai-engineer-london-211215": {
+    "company": "Mistral.ai",
+    "first_seen": "2026-12-03T06:53:38.391682+00:00",
+    "title": "Senior Applied AI Engineer",
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/mistralai/senior-applied-ai-engineer-london-211215"
+  },
+  "arbeitnow:senior-applied-ai-engineer-munich-494843": {
+    "company": "Mistral.ai",
+    "first_seen": "2026-12-03T06:53:38.391682+00:00",
+    "title": "Senior Applied AI Engineer",
+    "url": "https://www.arbeitnow.com/jobs/companies/mistralai/senior-applied-ai-engineer-munich-494843"
+  },
+  "arbeitnow:senior-applied-ai-engineer-paris-183391": {
+    "company": "Mistral.ai",
+    "first_seen": "2026-12-03T06:53:38.391682+00:00",
+    "title": "Senior Applied AI Engineer",
+    "url": "https://www.arbeitnow.fr/jobs/companies/mistralai/senior-applied-ai-engineer-paris-183391"
+  },
   "arbeitnow:senior-applied-ml-engineer-kimchi-model-router-165679": {
     "company": "Kimchi",
     "first_seen": "2026-10-16T11:14:42.591371+00:00",
@@ -484,6 +526,12 @@
     "first_seen": "2026-08-11T22:34:49.469658+00:00",
     "title": "Senior Research Engineer (Agentic Behavior)",
     "url": "https://www.arbeitnow.co.uk/jobs/companies/jetbrains/senior-research-engineer-agentic-behavior-london-392243"
+  },
+  "arbeitnow:senior-staff-machine-learning-engineer-ai-platform-lead-london-76534": {
+    "company": "Hive Autonomy",
+    "first_seen": "2026-12-03T06:53:38.391682+00:00",
+    "title": "Senior / Staff Machine Learning Engineer (AI Platform Lead)",
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/hive-autonomy/senior-staff-machine-learning-engineer-ai-platform-lead-london-76534"
   },
   "arbeitnow:senior-staff-machine-learning-engineer-clinical-ai-teams-paris-paris-480179": {
     "company": "Doctolib",
