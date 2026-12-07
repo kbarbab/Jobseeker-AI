@@ -137,6 +137,12 @@
     "title": "Applied AI Engineer, AI for Mistral",
     "url": "https://www.arbeitnow.fr/jobs/companies/mistralai/applied-ai-engineer-ai-for-mistral-paris-22161"
   },
+  "arbeitnow:applied-ai-engineer-beneficial-deployments-clinical-development-rare-and-neglected-diseases-london-234048": {
+    "company": "anthropic",
+    "first_seen": "2026-12-07T03:01:15.676365+00:00",
+    "title": "Applied AI Engineer, Beneficial Deployments (Clinical Development, Rare and Neglected Diseases)",
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/anthropic/applied-ai-engineer-beneficial-deployments-clinical-development-rare-and-neglected-diseases-london-234048"
+  },
   "arbeitnow:applied-ai-engineer-beneficial-deployments-lab-automation-london-195597": {
     "company": "anthropic",
     "first_seen": "2026-12-03T06:53:38.391682+00:00",
@@ -467,6 +473,12 @@
     "title": "Senior Applied ML Engineer | Kimchi (Model Router)",
     "url": "https://www.arbeitnow.com/jobs/companies/kimchi/senior-applied-ml-engineer-kimchi-model-router-402728"
   },
+  "arbeitnow:senior-applied-ml-engineer-kimchi-model-router-67884": {
+    "company": "Kimchi",
+    "first_seen": "2026-12-07T03:01:15.676365+00:00",
+    "title": "Senior Applied ML Engineer | Kimchi (Model Router)",
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/kimchi/senior-applied-ml-engineer-kimchi-model-router-67884"
+  },
   "arbeitnow:senior-machine-learning-engineer-adas-london-55504": {
     "company": "Wayve",
     "first_seen": "2026-12-06T15:30:46.187328+00:00",
@@ -497,17 +509,35 @@
     "title": "Senior Machine Learning Engineer \u2013 LLMs",
     "url": "https://www.arbeitnow.nl/jobs/companies/prosus/senior-machine-learning-engineer-llms-amsterdam-394348"
   },
+  "arbeitnow:senior-ml-engineer-kimchi-inference-stack-optimization-156825": {
+    "company": "Kimchi",
+    "first_seen": "2026-12-07T03:01:15.676365+00:00",
+    "title": "Senior ML Engineer | Kimchi (Inference Stack Optimization)",
+    "url": "https://www.arbeitnow.fr/jobs/companies/kimchi/senior-ml-engineer-kimchi-inference-stack-optimization-156825"
+  },
   "arbeitnow:senior-ml-engineer-kimchi-inference-stack-optimization-248455": {
     "company": "Kimchi",
     "first_seen": "2026-10-16T11:14:42.591371+00:00",
     "title": "Senior ML Engineer | Kimchi (Inference Stack Optimization)",
     "url": "https://www.arbeitnow.com/jobs/companies/kimchi/senior-ml-engineer-kimchi-inference-stack-optimization-248455"
   },
+  "arbeitnow:senior-ml-engineer-kimchi-inference-stack-optimization-373134": {
+    "company": "Kimchi",
+    "first_seen": "2026-12-07T03:01:15.676365+00:00",
+    "title": "Senior ML Engineer | Kimchi (Inference Stack Optimization)",
+    "url": "https://www.arbeitnow.nl/jobs/companies/kimchi/senior-ml-engineer-kimchi-inference-stack-optimization-373134"
+  },
   "arbeitnow:senior-ml-engineer-kimchi-inference-stack-optimization-375002": {
     "company": "Kimchi",
     "first_seen": "2026-10-16T11:14:42.591371+00:00",
     "title": "Senior ML Engineer | Kimchi (Inference Stack Optimization)",
     "url": "https://www.arbeitnow.nl/jobs/companies/kimchi/senior-ml-engineer-kimchi-inference-stack-optimization-375002"
+  },
+  "arbeitnow:senior-ml-engineer-kimchi-inference-stack-optimization-475206": {
+    "company": "Kimchi",
+    "first_seen": "2026-12-07T03:01:15.676365+00:00",
+    "title": "Senior ML Engineer | Kimchi (Inference Stack Optimization)",
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/kimchi/senior-ml-engineer-kimchi-inference-stack-optimization-475206"
   },
   "arbeitnow:senior-ml-engineer-kimchi-inference-stack-optimization-91477": {
     "company": "Kimchi",
